@@ -1,0 +1,46 @@
+package first;
+
+public class string {
+	
+	public static void main(String[] args) {
+		
+		String s=new String("welcome");
+		System.out.println(s);
+		String f=new String("Thankyou");
+		System.out.println(f);
+		System.out.println(s.charAt(1));	
+		System.out.println(s.codePointAt(1));
+		System.out.println(s.codePointBefore(1));
+		System.out.println(s.compareTo(f));
+		System.out.println(s.compareToIgnoreCase(f));
+		System.out.println(s.concat("To my home"));
+		System.out.println(s.contains("come"));
+		System.out.println(s.contentEquals("wel"));
+		System.out.println(s.endsWith("g"));
+		System.out.println(s.formatted("j"));
+		System.out.println(s.hashCode());
+		System.out.println(s.indent(4));
+		System.out.println(s.indexOf("0"));
+		System.out.println(s.equalsIgnoreCase("welcome"));
+		
+		System.out.println("--------------------");
+		
+////		buffer
+//		String t=new String("java");
+//		System.out.println(t);
+//		System.out.println(t.indexOf("3"));
+//		System.out.println();
+//		System.out.println();
+//		System.out.println();
+//		System.out.println();
+//		System.out.println();
+//		System.out.println();
+//		System.out.println();
+//		System.out.println();
+//		System.out.println();
+//		System.out.println();
+//		System.out.println();
+		
+	}
+
+}
