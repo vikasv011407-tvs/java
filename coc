@@ -1,0 +1,19 @@
+package first;
+
+class a{
+	int a=20;
+	int b=30;
+	 a(){		
+		System.out.println(a+b);	
+	}
+	void sub() {
+		System.out.println(a-b);
+	}
+}
+public class coc {
+	
+	public static void main(String[] args) {	
+		a ob=new a();
+		ob.sub();		
+	}
+}
