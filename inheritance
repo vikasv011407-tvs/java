@@ -1,0 +1,44 @@
+package first;
+import java.util.Scanner;
+class sing{
+	String Username="vikas";
+	int Password=12345;
+	void details() {
+		System.out.println(Username+"   "+Password);
+	}
+}
+class login extends sing{
+	Scanner sc=new Scanner(System.in);
+	void log() {
+		String u=sc.next();
+		int p=sc.nextInt();
+		if(Username.equals(u)) {
+			if(Password==(p)) {
+				System.out.println("log in");	
+			}
+			else {
+				System.out.println("invalid password");
+			}
+		}
+		else {
+			System.out.println("invalid username");
+		}	
+	}
+}
+class reset extends sing{
+	void add() {
+		System.out.println("welcom reset page");
+		details();
+	}
+}
+public class inh {
+	public static void main(String[] args) {
+		reset ob=new reset();
+		ob.add();
+//		sing op=new sing();
+		ob.details();
+		login obj=new login();
+		obj.log();
+		ob.details();		
+	}
+}
